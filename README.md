@@ -5,6 +5,7 @@
 [![Node.js](https://img.shields.io/node/v/checkout-test-mcp)](package.json)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-io.github.ahmetkorkmaz3%2Fcheckout--test--mcp-6e56cf)](https://registry.modelcontextprotocol.io/v0/servers?search=checkout-test-mcp)
+[![Glama](https://glama.ai/mcp/servers/ahmetkorkmaz3/checkout-test-mcp/badges/score.svg)](https://glama.ai/mcp/servers/ahmetkorkmaz3/checkout-test-mcp)
 
 An MCP server that lets AI agents run end-to-end checkout and payment test scenarios against e-commerce **test environments**, and get structured results they can act on.
 
