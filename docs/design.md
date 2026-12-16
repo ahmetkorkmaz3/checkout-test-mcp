@@ -14,17 +14,17 @@ Related files:
 | Package                        | Version                        | Note                                                                                    |
 | ------------------------------ | ------------------------------ | --------------------------------------------------------------------------------------- |
 | Node.js                        | 26.13.1 (Active LTS "Lithium") | Node 24 "Krypton" is still LTS. Local machine has 22.21.1.                              |
-| `@modelcontextprotocol/server` | 2.4.0                          | SDK v2, the stable line. Implements MCP spec 2026-07-28. Needs Node >= 20 and zod ^4.2. |
+| `@modelcontextprotocol/server` | 2.5.0                          | SDK v2, the stable line. Implements MCP spec 2026-07-28. Needs Node >= 20 and zod ^4.2. |
 | `@modelcontextprotocol/sdk`    | 1.32.2                         | v1 line. Do not use. v2 replaces it.                                                    |
 | `@modelcontextprotocol/node`   | 2.4.0                          | Node HTTP adapter. Only for the later HTTP transport.                                   |
-| `playwright`                   | 1.65.1                         | Library package, not `@playwright/test`. Needs Node >= 20.                              |
+| `playwright`                   | 1.66.0                         | Library package, not `@playwright/test`. Needs Node >= 20.                              |
 | `zod`                          | 4.6.7                          | One source for all schemas.                                                             |
 | `yaml`                         | 2.9.1                          | Scenario and config parser.                                                             |
 | `typescript`                   | 7.0.2                          | Native compiler. See open question Q10.                                                 |
-| `vitest`                       | 5.1.1                          | Unit and integration tests.                                                             |
-| `tsx`                          | 4.23.15                        | Dev runner.                                                                             |
-| `@biomejs/biome`               | 2.6.8                          | Lint and format.                                                                        |
-| `@types/node`                  | 26.6.6                         | TS >= 6 needs `"types": ["node"]` in tsconfig (SDK README).                             |
+| `vitest`                       | 5.1.2                          | Unit and integration tests.                                                             |
+| `tsx`                          | 4.23.16                        | Dev runner.                                                                             |
+| `@biomejs/biome`               | 2.6.11                         | Lint and format.                                                                        |
+| `@types/node`                  | 26.6.12                        | TS >= 6 needs `"types": ["node"]` in tsconfig (SDK README).                             |
 
 SDK v2 API facts that the design uses:
 

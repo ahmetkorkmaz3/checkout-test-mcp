@@ -146,15 +146,7 @@ const PAYMENT_METHOD =
   /(?<![\p{L}\p{N}])(kapıda ödeme|havale|eft|nachnahme|überweisung|contre-remboursement|virement|contrareembolso|transferencia|contrassegno|bonifico|rembours|overboeking|cash on delivery|bank transfer|credit card|debit card|kredi kartı|banka kartı|kreditkarte|carte bancaire|carte de crédit|tarjeta de crédito|carta di credito|creditcard|paypal|klarna)/iu;
 
 type FieldKind =
-  | 'email'
-  | 'phone'
-  | 'full_name'
-  | 'given_name'
-  | 'family_name'
-  | 'postcode'
-  | 'address'
-  | 'city'
-  | 'title';
+  'email' | 'phone' | 'full_name' | 'given_name' | 'family_name' | 'postcode' | 'address' | 'city' | 'title';
 
 /** Fictional values. The guest email comes from guestEmail(). The phone comes from phoneValue(). */
 const VALUES: Record<Exclude<FieldKind, 'email' | 'phone' | 'postcode'>, string> = {
