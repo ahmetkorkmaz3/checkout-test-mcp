@@ -8,9 +8,7 @@ import type { ProbeResult } from './probe.js';
 import { matchesKind } from './words.js';
 
 export type CardSource =
-  | { kind: 'site_select'; option: string; value?: string }
-  | { kind: 'registry'; card_id: string }
-  | null;
+  { kind: 'site_select'; option: string; value?: string } | { kind: 'registry'; card_id: string } | null;
 
 export interface Suggestion {
   id: string;

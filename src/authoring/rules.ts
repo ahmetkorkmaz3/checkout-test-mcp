@@ -51,8 +51,7 @@ export function applyFixes(
 }
 
 type HouseInput =
-  | { kind: 'scenario'; raw: Scenario; expanded: Scenario }
-  | { kind: 'fragment'; raw: Fragment };
+  { kind: 'scenario'; raw: Scenario; expanded: Scenario } | { kind: 'fragment'; raw: Fragment };
 
 const KEBAB = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 // Two underscores in a row are reserved: expansion joins include id and step id with "__".

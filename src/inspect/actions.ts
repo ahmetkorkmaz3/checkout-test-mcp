@@ -60,14 +60,7 @@ export function isContinueName(name: string): boolean {
  * `list` is a custom select (role combobox), and `list_option` is one of its options (role option).
  */
 export type ClickKind =
-  | 'add_to_cart'
-  | 'cart'
-  | 'checkout'
-  | 'guest'
-  | 'cookie_reject'
-  | 'continue'
-  | 'list'
-  | 'list_option';
+  'add_to_cart' | 'cart' | 'checkout' | 'guest' | 'cookie_reject' | 'continue' | 'list' | 'list_option';
 
 // Host words: these match at the start of a host label, so "payments" and "cards" count.
 const HOST_PREFIX_WORDS = [
