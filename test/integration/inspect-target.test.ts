@@ -435,6 +435,8 @@ describe('inspect_target', () => {
     const b = (await call({ target: 'shop-local', idempotency_key: 'inspect-fail-02' })).structuredContent;
     expect(b.status).toBe('finished');
     expect(b.site).not.toBeNull();
+    // The report is ready just before the job releases its slot.
+    await managers[0]?.idle();
     expect(slots.inUse).toBe(0);
   });
 
