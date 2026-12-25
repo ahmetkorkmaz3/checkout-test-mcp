@@ -34,11 +34,11 @@ Pin exact versions in `package.json` (no `^` or `~`). Check the registry before 
 | Package                        | Version                                            |
 | ------------------------------ | -------------------------------------------------- |
 | Node.js                        | `>=22.12` in engines (Vitest 5 minimum), 26.x in dev and CI |
-| `@modelcontextprotocol/server` | 2.5.0 (SDK v2, not `@modelcontextprotocol/sdk` v1) |
-| `playwright`                   | 1.66.0 (library, not `@playwright/test`)           |
+| `@modelcontextprotocol/server` | 2.6.0 (SDK v2, not `@modelcontextprotocol/sdk` v1) |
+| `playwright`                   | 1.66.1 (library, not `@playwright/test`)           |
 | `zod`                          | 4.6.7                                              |
 | `yaml`                         | 2.9.1                                              |
-| `typescript`                   | 7.0.2                                              |
+| `typescript`                   | 7.1.2                                              |
 | `vitest`                       | 5.1.2                                              |
 | `tsx`                          | 4.23.16                                            |
 | `@biomejs/biome`               | 2.6.11                                             |
